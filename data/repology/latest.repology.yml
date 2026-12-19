@@ -24,6 +24,32 @@
     - omni+alpine@hack.org
   licenses:
     - Apache-2.0 OR MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: strace-tui
+  binname: strace-tui
+  visiblename: strace-tui
+  version: 1.0.1
+  origversion: 1.0.1-r1
+  status: newest
+  summary: terminal user interface for visualizing and exploring strace output
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: strace-tui
+  binname: strace-tui-doc
+  visiblename: strace-tui-doc
+  version: 1.0.1
+  origversion: 1.0.1-r1
+  status: newest
+  summary: terminal user interface for visualizing and exploring strace output (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: alpine_edge
   subrepo: community
   srcname: strace-tui
@@ -87,6 +113,18 @@
     - anelgarhy@aur
   licenses:
     - Apache
+    - MIT
+- repo: nix_stable_26_11
+  srcname: strace-tui
+  visiblename: strace-tui
+  version: 1.0.1
+  origversion: null
+  status: newest
+  summary: A terminal user interface (TUI) for visualizing and exploring strace output
+  maintainers:
+    - pol.dellaiera@protonmail.com
+  licenses:
+    - Apache-2.0
     - MIT
 - repo: nix_unstable
   srcname: strace-tui
