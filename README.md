@@ -45,18 +45,27 @@ Total: **11,760** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 27 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 40 |
-| 360d | 2025-12-29 | 2 | 0 | 0 | 3 | 0 | 113 |
-| last720d | 2025-01-03 | 2 | 0 | 0 | 3 | 0 | 113 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 27 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 40 |
+| 360d | 2025-12-30 | 2 | 0 | 0 | 3 | 0 | 113 |
+| last720d | 2025-01-04 | 2 | 0 | 0 | 3 | 0 | 113 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [strace-tui-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Rodrigodd/strace-tui/releases/download/v1.0.1/strace-tui-x86_64-unknown-linux-gnu.tar.gz) | 1019.9 KiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/strace-tui). **12** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.0.1` | ✅ latest |
+| Alpine edge | `1.0.1` | ✅ latest |
 
 ## Improve this data
 
@@ -67,4 +76,4 @@ Install metadata for strace-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:51:19Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:55:23Z._
