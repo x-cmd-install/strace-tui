@@ -45,12 +45,12 @@ Total: **11,760** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 27 |
-| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 40 |
-| 360d | 2026-01-06 | 2 | 0 | 0 | 3 | 0 | 113 |
-| last720d | 2025-01-11 | 2 | 0 | 0 | 3 | 0 | 113 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 27 |
+| last180d | 2026-07-06 | 0 | 0 | 0 | 0 | 0 | 40 |
+| 360d | 2026-01-07 | 2 | 0 | 0 | 3 | 0 | 113 |
+| last720d | 2025-01-12 | 2 | 0 | 0 | 3 | 0 | 113 |
 
 ## Release assets
 
@@ -67,4 +67,4 @@ Install metadata for strace-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:58Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:10:19Z._
